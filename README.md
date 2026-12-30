@@ -15,3 +15,7 @@ uv sync
 # run to build packages
 uv pip install .
 ```
+
+## how it works
+
+![data-dude-v1](./diagrams/data-dude-v1.svg)
